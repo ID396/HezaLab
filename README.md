@@ -4,6 +4,8 @@ Browser-based practical science learning for students, teachers, and schools.
 HezaLab combines interactive virtual laboratories with classroom and student
 workspaces to make practical science accessible on the web.
 
+![Students exploring virtual reality in a classroom](./docs/images/hezalab-vr-classroom.jpg)
+
 ## Features
 
 - Interactive physics, chemistry, and biology simulations.
